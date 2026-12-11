@@ -34,7 +34,6 @@ Versi yang sudah dikonfirmasi dari daftar `pip list` pada environment Python pen
 
 | Package | Versi |
 |---|---:|
-| Python | 3.14.6 |
 | Streamlit | 1.66.1 |
 | Pandas | 3.1.0 |
 | NumPy | 2.4.6 |
